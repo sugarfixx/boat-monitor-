@@ -5,12 +5,15 @@
 
 void setup()
 {
-
     Serial.begin(115200);
-    Serial.printf("Firmware: %s\n", FW_VERSION);
-    delay(1000);
+    delay(2000);
 
-    logInfo("Boat Monitor Starting");
+    Serial.println();
+    Serial.println("================================");
+    Serial.printf("Boat Monitor FW %s\n", FW_VERSION);
+    Serial.println("================================");
+
+    logInfo("System startup complete");
 }
 
 void loop()
